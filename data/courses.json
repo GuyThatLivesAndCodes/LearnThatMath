@@ -1,0 +1,34 @@
+[
+  {
+    "id": "simplifying-equations",
+    "title": "Simplifying Equations",
+    "description": "Learn to simplify algebraic equations step by step",
+    "topic": "algebra",
+    "difficulty": "beginner",
+    "enabled": true
+  },
+  {
+    "id": "solving-linear-equations",
+    "title": "Solving Linear Equations",
+    "description": "Master solving single-variable linear equations",
+    "topic": "algebra",
+    "difficulty": "beginner",
+    "enabled": true
+  },
+  {
+    "id": "systems-of-equations",
+    "title": "Systems of Equations",
+    "description": "Solve systems of equations using multiple methods",
+    "topic": "algebra",
+    "difficulty": "intermediate",
+    "enabled": true
+  },
+  {
+    "id": "quadratic-equations",
+    "title": "Quadratic Equations",
+    "description": "Learn to solve quadratic equations using various techniques",
+    "topic": "algebra",
+    "difficulty": "intermediate",
+    "enabled": true
+  }
+]
